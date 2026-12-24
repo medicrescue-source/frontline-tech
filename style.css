@@ -318,3 +318,23 @@ top:var(--promo-h,0px);
 body{
 padding-top:var(--promo-h,0px);
 }
+
+/* Keep navigation on one line on narrow phones. */
+@media(max-width:400px){
+nav li{
+margin-right:10px;
+}
+}
+
+/* Leave room below the fixed navigation on tablets. */
+@media(min-width:701px) and (max-width:900px){
+.hero{
+height:auto;
+min-height:520px;
+padding:90px 0 50px;
+}
+
+.hero h1{
+font-size:clamp(36px,7vw,70px);
+}
+}
